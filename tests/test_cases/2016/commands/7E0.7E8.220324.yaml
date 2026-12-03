@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220324
+test_cases:
+- expected_values:
+    MKX_HPFP_V: 0.84555
+  response: 7E80562032400AD
+- expected_values:
+    MKX_HPFP_V: 1.19746
+  response: 7E80562032400F5
+- expected_values:
+    MKX_HPFP_V: 1.27077
+  response: '7E8056203240104'

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22033E
+test_cases:
+- expected_values:
+    MKX_TIP_ABS: 14.26847
+  response: 7E80562033E3260
+- expected_values:
+    MKX_TIP_ABS: 14.44218
+  response: 7E80562033E32FD
+- expected_values:
+    MKX_TIP_ABS: 14.45325
+  response: 7E80562033E3307
+- expected_values:
+    MKX_TIP_ABS: 15.19123
+  response: 7E80562033E35A2

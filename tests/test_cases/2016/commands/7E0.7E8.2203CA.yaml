@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2203CA
+test_cases:
+- expected_values:
+    MKX_MCT: 76
+  response: 7E8046203CA4C
+- expected_values:
+    MKX_MCT: 80
+  response: 7E8046203CA50
+- expected_values:
+    MKX_MCT: 81
+  response: 7E8046203CA51
+- expected_values:
+    MKX_MCT: 82
+  response: 7E8046203CA52
+- expected_values:
+    MKX_MCT: 83
+  response: 7E8046203CA53
+- expected_values:
+    MKX_MCT: 84
+  response: 7E8046203CA54
+- expected_values:
+    MKX_MCT: 85
+  response: 7E8046203CA55
+- expected_values:
+    MKX_MCT: 86
+  response: 7E8046203CA56
+- expected_values:
+    MKX_MCT: 87
+  response: 7E8046203CA57

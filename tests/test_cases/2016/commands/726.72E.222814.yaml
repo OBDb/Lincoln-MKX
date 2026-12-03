@@ -1,5 +1,20 @@
 command_id: 726.72E.222814
 test_cases:
 - expected_values:
-    LINCOLN_TP_FR: 33.85
+    MKX_TP_FR: 32.55
+  response: 72E05622814028B
+- expected_values:
+    MKX_TP_FR: 33.85
   response: 72E0562281402A5
+- expected_values:
+    MKX_TP_FR: 34.3
+  response: 72E0562281402AE
+- expected_values:
+    MKX_TP_FR: 34.55
+  response: 72E0562281402B3
+- expected_values:
+    MKX_TP_FR: 34.8
+  response: 72E0562281402B8
+- expected_values:
+    MKX_TP_FR: 35.05
+  response: 72E0562281402BD

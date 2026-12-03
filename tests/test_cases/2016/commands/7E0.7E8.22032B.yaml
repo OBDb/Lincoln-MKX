@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22032B
+test_cases:
+- expected_values:
+    MKX_ACC_POS: 0
+  response: 7E80462032B00
+- expected_values:
+    MKX_ACC_POS: 6.5
+  response: 7E80462032B0D
+- expected_values:
+    MKX_ACC_POS: 9
+  response: 7E80462032B12
+- expected_values:
+    MKX_ACC_POS: 10.5
+  response: 7E80462032B15
+- expected_values:
+    MKX_ACC_POS: 11.5
+  response: 7E80462032B17
+- expected_values:
+    MKX_ACC_POS: 14
+  response: 7E80462032B1C
+- expected_values:
+    MKX_ACC_POS: 14.5
+  response: 7E80462032B1D
+- expected_values:
+    MKX_ACC_POS: 16.5
+  response: 7E80462032B21

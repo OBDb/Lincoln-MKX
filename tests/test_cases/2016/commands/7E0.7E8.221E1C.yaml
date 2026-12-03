@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.221E1C
 test_cases:
 - expected_values:
-    LINCOLN_TOT: 27.25
+    MKX_TOT: 27.25
   response: 7E805621E1C01B4
 - expected_values:
-    LINCOLN_TOT: 30.3125
-  response: 7E805621E1C01E5
+    MKX_TOT: 63.8125
+  response: 7E805621E1C03FD
+- expected_values:
+    MKX_TOT: 64.375
+  response: 7E805621E1C0406

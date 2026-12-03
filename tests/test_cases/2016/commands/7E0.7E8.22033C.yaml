@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22033C
+test_cases:
+- expected_values:
+    MKX_TIP_V: 1.49902
+  response: 7E80562033C0133
+- expected_values:
+    MKX_TIP_V: 1.50391
+  response: 7E80562033C0134
+- expected_values:
+    MKX_TIP_V: 1.51367
+  response: 7E80562033C0136
+- expected_values:
+    MKX_TIP_V: 1.51855
+  response: 7E80562033C0137
+- expected_values:
+    MKX_TIP_V: 1.52344
+  response: 7E80562033C0138
+- expected_values:
+    MKX_TIP_V: 1.52832
+  response: 7E80562033C0139
+- expected_values:
+    MKX_TIP_V: 1.5332
+  response: 7E80562033C013A
+- expected_values:
+    MKX_TIP_V: 1.55273
+  response: 7E80562033C013E
+- expected_values:
+    MKX_TIP_V: 1.5918
+  response: 7E80562033C0146

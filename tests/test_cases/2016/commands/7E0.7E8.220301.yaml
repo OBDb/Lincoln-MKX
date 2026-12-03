@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220301
+test_cases:
+- expected_values:
+    MKX_MAP_V: 0.32031
+  response: '7E8056203010148'
+- expected_values:
+    MKX_MAP_V: 1.24609
+  response: 7E80562030104FC
+- expected_values:
+    MKX_MAP_V: 1.26074
+  response: 7E805620301050B

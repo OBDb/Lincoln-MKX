@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220307
+test_cases:
+- expected_values:
+    MKX_LPFP_DUTY: 24.73755
+  response: 7E8056203071FAA
+- expected_values:
+    MKX_LPFP_DUTY: 25.79041
+  response: '7E8056203072103'
+- expected_values:
+    MKX_LPFP_DUTY: 26.53503
+  response: 7E80562030721F7
+- expected_values:
+    MKX_LPFP_DUTY: 35.31494
+  response: 7E8056203072D34
