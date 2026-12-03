@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
-    LINCOLN_FLI: 97.2549
+    MKX_FLI: 21.56863
+  response: 7E80462F42F37
+- expected_values:
+    MKX_FLI: 22.7451
+  response: 7E80462F42F3A
+- expected_values:
+    MKX_FLI: 97.2549
   response: 7E80462F42FF8

@@ -1,5 +1,29 @@
 command_id: 7E0.7E8.22DD01|fc=1
 test_cases:
 - expected_values:
-    LINCOLN_ODO: 101401
+    MKX_ODO: 101401
   response: 7E80662DD01018C19
+- expected_values:
+    MKX_ODO: 236912
+  response: 7E80662DD01039D70
+- expected_values:
+    MKX_ODO: 237017
+  response: 7E80662DD01039DD9
+- expected_values:
+    MKX_ODO: 237018
+  response: 7E80662DD01039DDA
+- expected_values:
+    MKX_ODO: 237019
+  response: 7E80662DD01039DDB
+- expected_values:
+    MKX_ODO: 237020
+  response: 7E80662DD01039DDC
+- expected_values:
+    MKX_ODO: 237021
+  response: 7E80662DD01039DDD
+- expected_values:
+    MKX_ODO: 237022
+  response: 7E80662DD01039DDE
+- expected_values:
+    MKX_ODO: 237023
+  response: 7E80662DD01039DDF

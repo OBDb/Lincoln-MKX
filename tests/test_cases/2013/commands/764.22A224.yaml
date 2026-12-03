@@ -1,11 +1,11 @@
 command_id: 764.22A224
 test_cases:
 - expected_values:
-    LINCOLN_CC_TGT_VSS: 0
+    MKX_CC_TGT_VSS_RAW: 0
   response: 76C0562A2240000
 - expected_values:
-    LINCOLN_CC_TGT_VSS: 3.96
+    MKX_CC_TGT_VSS_RAW: 11
   response: 76C0562A224000B
 - expected_values:
-    LINCOLN_CC_TGT_VSS: -13.68
+    MKX_CC_TGT_VSS_RAW: 65498
   response: 76C0562A224FFDA

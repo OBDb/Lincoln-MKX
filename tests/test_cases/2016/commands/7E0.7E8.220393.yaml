@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220393
+test_cases:
+- expected_values:
+    MKX_AC_P: 93.40431
+  response: '7E8056203930142'
+- expected_values:
+    MKX_AC_P: 147.64843
+  response: 7E80562039301FD
+- expected_values:
+    MKX_AC_P: 149.38888
+  response: '7E8056203930203'

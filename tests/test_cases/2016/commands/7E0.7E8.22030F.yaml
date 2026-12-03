@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22030F
+test_cases:
+- expected_values:
+    MKX_CL: 0.84998
+  response: 7E80562030F6CCC
+- expected_values:
+    MKX_CL: 0.99191
+  response: 7E80562030F7EF7
+- expected_values:
+    MKX_CL: 0.99243
+  response: 7E80562030F7F08
+- expected_values:
+    MKX_CL: 1.07739
+  response: 7E80562030F89E8

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220353
+test_cases:
+- expected_values:
+    MKX_BARO: 14.03083
+  response: '7E8056203530183'
+- expected_values:
+    MKX_BARO: 14.28462
+  response: 7E805620353018A
+- expected_values:
+    MKX_BARO: 14.32087
+  response: 7E805620353018B

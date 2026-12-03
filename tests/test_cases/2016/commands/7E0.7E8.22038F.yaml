@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22038F
+test_cases:
+- expected_values:
+    MKX_ECT: 61.42188
+  response: 7E80562038F0F5B
+- expected_values:
+    MKX_ECT: 64.15625
+  response: 7E80562038F100A
+- expected_values:
+    MKX_ECT: 71.85938
+  response: 7E80562038F11F7
+- expected_values:
+    MKX_ECT: 88.39062
+  response: 7E80562038F1619

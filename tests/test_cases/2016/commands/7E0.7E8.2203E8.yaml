@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2203E8
+test_cases:
+- expected_values:
+    MKX_OAR: 0.17816
+  response: 7E8056203E80B67
+- expected_values:
+    MKX_OAR: 0.18457
+  response: 7E8056203E80BD0
+- expected_values:
+    MKX_OAR: 0.29968
+  response: 7E8056203E8132E

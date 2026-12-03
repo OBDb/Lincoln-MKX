@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203DC
+test_cases:
+- expected_values:
+    MKX_HPFP_DES: 303.12888
+  response: 7E8056203DC00D1
+- expected_values:
+    MKX_HPFP_DES: 374.19737
+  response: 7E8056203DC0102
+- expected_values:
+    MKX_HPFP_DES: 741.14285
+  response: 7E8056203DC01FF
+- expected_values:
+    MKX_HPFP_DES: 1037.01984
+  response: 7E8056203DC02CB
