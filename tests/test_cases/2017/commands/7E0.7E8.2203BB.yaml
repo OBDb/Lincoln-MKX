@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2203BB
+test_cases:
+- expected_values:
+    MKX_VCT_EXH_DES: 0
+  response: 7E8056203BB0000
+- expected_values:
+    MKX_VCT_EXH_DES: 15.4375
+  response: 7E8056203BB00F7
+- expected_values:
+    MKX_VCT_EXH_DES: 39.5
+  response: 7E8056203BB0278
+- expected_values:
+    MKX_VCT_EXH_DES: 39.8125
+  response: 7E8056203BB027D
+- expected_values:
+    MKX_VCT_EXH_DES: 39.9375
+  response: 7E8056203BB027F

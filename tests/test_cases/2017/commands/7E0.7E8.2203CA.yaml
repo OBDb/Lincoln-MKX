@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203CA
+test_cases:
+- expected_values:
+    MKX_MCT: 46
+  response: 7E8046203CA2E
+- expected_values:
+    MKX_MCT: 47
+  response: 7E8046203CA2F
+- expected_values:
+    MKX_MCT: 48
+  response: 7E8046203CA30
+- expected_values:
+    MKX_MCT: 49
+  response: 7E8046203CA31
