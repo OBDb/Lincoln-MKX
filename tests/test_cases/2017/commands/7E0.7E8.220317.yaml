@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.220317
+test_cases:
+- expected_values:
+    MKX_VCT_EXH_DUTY: 0
+  response: '7E8056203170000'
+- expected_values:
+    MKX_VCT_EXH_DUTY: 25.6012
+  response: 7E80562031720C5
+- expected_values:
+    MKX_VCT_EXH_DUTY: 26.42822
+  response: 7E80562031721D4
+- expected_values:
+    MKX_VCT_EXH_DUTY: 34.27734
+  response: 7E8056203172BE0
+- expected_values:
+    MKX_VCT_EXH_DUTY: 35.61401
+  response: 7E8056203172D96
+- expected_values:
+    MKX_VCT_EXH_DUTY: 37.04529
+  response: 7E8056203172F6B
+- expected_values:
+    MKX_VCT_EXH_DUTY: 39.34021
+  response: 7E805620317325B

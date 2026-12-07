@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2203BA
+test_cases:
+- expected_values:
+    MKX_AAT_V: 3.87097
+  response: 7E8056203BA0318
+- expected_values:
+    MKX_AAT_V: 3.88563
+  response: 7E8056203BA031B
+- expected_values:
+    MKX_AAT_V: 3.89052
+  response: 7E8056203BA031C
+- expected_values:
+    MKX_AAT_V: 3.89541
+  response: 7E8056203BA031D
+- expected_values:
+    MKX_AAT_V: 3.90518
+  response: 7E8056203BA031F

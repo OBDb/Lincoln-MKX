@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22DD01|fc=1
+test_cases:
+- expected_values:
+    MKX_ODO: 104961
+  response: 7E80662DD01019A01
+- expected_values:
+    MKX_ODO: 104962
+  response: 7E80662DD01019A02
+- expected_values:
+    MKX_ODO: 104963
+  response: 7E80662DD01019A03
