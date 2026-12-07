@@ -4,8 +4,5 @@ test_cases:
     MKX_ODO: 104961
   response: 7E80662DD01019A01
 - expected_values:
-    MKX_ODO: 104962
-  response: 7E80662DD01019A02
-- expected_values:
-    MKX_ODO: 104963
-  response: 7E80662DD01019A03
+    MKX_ODO: 104982
+  response: 7E80662DD01019A16
