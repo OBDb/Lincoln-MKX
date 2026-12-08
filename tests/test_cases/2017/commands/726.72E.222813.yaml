@@ -4,5 +4,5 @@ test_cases:
     MKX_TP_FL: 40.4
   response: '72E056228130328'
 - expected_values:
-    MKX_TP_FL: 43
-  response: 72E05622813035C
+    MKX_TP_FL: 43.15
+  response: 72E05622813035F

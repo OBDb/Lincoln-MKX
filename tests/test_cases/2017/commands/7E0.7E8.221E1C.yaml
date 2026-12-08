@@ -4,11 +4,11 @@ test_cases:
     MKX_TOT: 9.5
   response: 7E805621E1C0098
 - expected_values:
-    MKX_TOT: 15.4375
-  response: 7E805621E1C00F7
+    MKX_TOT: 47.875
+  response: 7E805621E1C02FE
 - expected_values:
-    MKX_TOT: 16.0625
-  response: 7E805621E1C0101
+    MKX_TOT: 48
+  response: 7E805621E1C0300
 - expected_values:
-    MKX_TOT: 33.125
-  response: 7E805621E1C0212
+    MKX_TOT: 65.375
+  response: 7E805621E1C0416
