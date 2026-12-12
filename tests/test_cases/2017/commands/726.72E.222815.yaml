@@ -1,8 +1,8 @@
 command_id: 726.72E.222815
 test_cases:
 - expected_values:
-    MKX_TP_RRO: 37.3
-  response: 72E0562281502EA
+    MKX_TP_RRO: 36.8
+  response: 72E0562281502E0
 - expected_values:
     MKX_TP_RRO: 38.3
   response: 72E0562281502FE
