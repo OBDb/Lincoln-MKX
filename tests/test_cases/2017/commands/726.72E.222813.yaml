@@ -1,8 +1,8 @@
 command_id: 726.72E.222813
 test_cases:
 - expected_values:
-    MKX_TP_FL: 39.15
-  response: 72E05622813030F
+    MKX_TP_FL: 38.8
+  response: '72E056228130308'
 - expected_values:
     MKX_TP_FL: 43.15
   response: 72E05622813035F
