@@ -10,5 +10,5 @@ test_cases:
     MKX_TOT: 47.875
   response: 7E805621E1C02FE
 - expected_values:
-    MKX_TOT: 65.375
-  response: 7E805621E1C0416
+    MKX_TOT: 64.1875
+  response: 7E805621E1C0403
