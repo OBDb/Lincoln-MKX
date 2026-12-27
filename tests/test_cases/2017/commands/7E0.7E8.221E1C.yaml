@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221E1C
 test_cases:
 - expected_values:
-    MKX_TOT: 7
-  response: 7E805621E1C0070
+    MKX_TOT: 4.5
+  response: 7E805621E1C0048
 - expected_values:
     MKX_TOT: 16
   response: 7E805621E1C0100
