@@ -93,7 +93,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "030F"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2014, 2015], "from": 2018 },
   "signals": [
-    {"id": "MKX_CL", "fmt": { "len": 16, "max": 1.99997, "mul": 0.0000305176, "unit": "scalar" }, "name": "Commanded lambda", "description": "The ratio of of oxygen in the combustion chamber compared to the amount that should have been present for ideal combustion."}
+    {"id": "MKX_CL", "fmt": { "len": 16, "max": 2, "mul": 0.0000305176, "unit": "scalar" }, "name": "Commanded lambda", "description": "The ratio of of oxygen in the combustion chamber compared to the amount that should have been present for ideal combustion."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0316"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2014, 2015], "from": 2018 },
   "signals": [
